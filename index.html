@@ -21,6 +21,12 @@
 <div id="sheet"><button id="cl" aria-label="tutup">×</button>
 <div class="v" id="v-letter"><h2>Satu surat kecil</h2><div class="ltr"><p class="big">Hii,</p><p>Merry Christmas! i hope life has been a little kinder to you lately. i'm glad our paths crossed and I hope we get to make more silly memories together. stay lovely and enjoy your little Christmas bubble. you deserve a good one. ♡</p><p class="big">Merry Christmas!<br></p></div></div>
 <div class="v" id="v-game"><h2>Cocokkan pasangannya</h2><p style="font-size:.9em">Buka dua kartu, cari yang kembar.</p><div id="grid"></div><div id="win"></div><small id="mv">langkah: 0</small><br><button class="pk" id="again">acak ulang</button></div>
-<div class="v" id="v-wish"><h2>Ucapan untuk aofie</h2><div id="wc">ketuk tombolnya ya</div><button class="pk" id="pick">berikan ucapan</button></div>
+<div class="v" id="v-wish"><h2>Ucapan untuk aofie</h2>
+<form id="wf">
+<input id="nm" name="nama" maxlength="50" placeholder="namamu" autocomplete="name" aria-label="nama">
+<textarea id="ps" name="pesan" maxlength="1000" rows="5" placeholder="tulis ucapanmu di sini..." aria-label="ucapan" required></textarea>
+<input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div id="st" role="status"></div>
+<button class="pk" id="send" type="submit">berikan ucapan</button></form></div>
 </div></div>
 <script src="script.js"></script></body></html>

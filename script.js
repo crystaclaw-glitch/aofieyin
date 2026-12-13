@@ -38,6 +38,6 @@ $('#mv').textContent='langkah: 0';$('#win').textContent='';
 $$('.m').forEach(b=>b.onclick=()=>{if(lock||b.classList.contains('f'))return;b.classList.add('f');
 if(!first){first=b;return}
 mv++;$('#mv').textContent='langkah: '+mv;const a=first;
-if(a.querySelector('.b').textContent==b.querySelector('.b').textContent){first=null;if(++ok==6)$('#win').textContent=`Cocok semua dalam ${mv} langkah! Merry Christmas, Solasta 🎉`}
+if(a.querySelector('.b').textContent==b.querySelector('.b').textContent){first=null;if(++ok==6)$('#win').textContent=`Cocok semua dalam ${mv} langkah! Merry Christmas 🎉`}
 else{lock=true;setTimeout(()=>{a.classList.remove('f');b.classList.remove('f');first=null;lock=false},800)}})}
 $('#again').onclick=mem;mem();

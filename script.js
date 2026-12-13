@@ -20,9 +20,16 @@ $$('.hs[data-v]').forEach(b=>b.onclick=e=>{burst(e.clientX,e.clientY);view(b.dat
 $('#dim').onclick=$('#cl').onclick=shut;
 // ayam
 let st;$('#bird').onclick=e=>{burst(e.clientX,e.clientY,'❤');$('#say').classList.add('on');clearTimeout(st);st=setTimeout(()=>$('#say').classList.remove('on'),2200)};
-// ucapan
-const WS=["Semoga hatimu hangat sepanjang musim hujan dan dingin ini.","Semoga rezekimu sederas hujan, tapi nggak bikin banjir.","Semoga 2027 jadi tahun yang ramah buat kamu.","Semoga tiap capekmu ada hasilnya.","Semoga kamu selalu punya alasan buat ketawa.","Terima kasih sudah jadi temanku. Beneran."];let wi=Math.floor(Math.random()*WS.length);
-$('#pick').onclick=()=>{const c=$('#wc');c.textContent=WS[wi++%WS.length];c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')};
+// ucapan -> Telegram (lewat _worker.js)
+$('#wf').onsubmit=async e=>{e.preventDefault();
+const f=e.target,btn=$('#send'),st=$('#st'),data=Object.fromEntries(new FormData(f));
+if(!data.pesan.trim()){st.textContent='ucapannya masih kosong';return}
+btn.disabled=true;st.textContent='mengirim...';
+try{const r=await fetch('/api/ucapan',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+const j=await r.json();if(!j.ok)throw 0;
+f.reset();st.textContent='Ucapanmu sudah terkirim. Makasih ya!';const k=btn.getBoundingClientRect();burst(k.left+k.width/2,k.top,'❤')}
+catch{st.textContent='Gagal terkirim, coba lagi sebentar ya'}
+btn.disabled=false};
 // memory
 const E=['🎄','🎁','⛄','🔔','⭐','🦌'];let first=null,lock=false,mv=0,ok=0;
 function mem(){const d=[...E,...E].sort(()=>Math.random()-.5);mv=0;ok=0;first=null;lock=false;

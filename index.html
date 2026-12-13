@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Merry Christmas, Solasta</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Caveat:wght@500;700&family=Caveat+Brush&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="snow"></canvas>
+<audio id="bgm" src="music/lagu.mp3" loop preload="auto"></audio>
+<div id="gate"><div class="sc">psst, Solasta</div><h1>kamu punya hadiah<br>Natal dari temanmu</h1><button id="open">buka</button></div>
+<button id="mu" aria-label="musik"></button>
+<div id="stage">
+<button class="hs" data-v="letter" style="left:11%;top:69.5%;width:19%;height:11%"></button>
+<button class="hs" data-v="game" style="left:32%;top:68%;width:15%;height:8.5%"></button>
+<button class="hs" data-v="wish" style="left:53.5%;top:57.5%;width:24%;height:16%"></button>
+<button class="hs" id="bird" style="left:46%;top:14.5%;width:21%;height:8%"></button>
+<span class="lb" style="left:20%;top:70%">surat</span><span class="lb" style="left:39.5%;top:68.5%">main yuk</span><span class="lb" style="left:65.5%;top:58%">ucapan</span>
+<div id="say">kok kok! Selamat Natal, Solasta!</div>
+<div class="to"><b>untuk Solasta</b><small>ketuk hadiah &amp; rumahnya ✦</small></div>
+<div id="dim"></div>
+<div id="sheet"><button id="cl" aria-label="tutup">×</button>
+<div class="v" id="v-letter"><h2>Satu surat kecil</h2><div class="ltr"><p class="big">Solasta,</p><p>Aku bingung mau ngasih apa, jadi aku bikinin kejutan kecil ini. Semoga kamu suka.</p><p>Makasih udah jadi teman yang enak diajak ngobrol, ngetawain hal receh bareng, dan bikin hari biasa jadi lebih ringan.</p><p>Semoga Natal ini hangat, perutmu kenyang, hatimu tenang, dan 2027 baik banget sama kamu.</p><p class="big">Merry Christmas!<br>— temanmu</p></div></div>
+<div class="v" id="v-game"><h2>Cocokkan pasangannya</h2><p style="font-size:.9em">Buka dua kartu, cari yang kembar.</p><div id="grid"></div><div id="win"></div><small id="mv">langkah: 0</small><br><button class="pk" id="again">acak ulang</button></div>
+<div class="v" id="v-wish"><h2>Ucapan dari rumah kecil</h2><div id="wc">ketuk tombolnya ya</div><button class="pk" id="pick">ambil ucapan</button></div>
+</div></div>
+<script src="script.js"></script></body></html>
